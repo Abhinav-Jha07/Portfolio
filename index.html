@@ -1,815 +1,138 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="valorant">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abhinav Jha // Tactical Portfolio | Top 2500 Valorant • National Football Trialist • Tech</title>
-  <meta name="description" content="Portfolio of Abhinav Jha — Newton School of Technology (Pune) student, Top 2500 Valorant player, National Football Trialist, District Gold Medalist, and Python/SQL/CLI Developer.">
-  <meta name="keywords" content="Abhinav Jha, Newton School of Technology, NST Pune, Valorant, Football, Python, SQL, CLI, Portfolio">
-  
-  <!-- Favicon using SVG -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50,5 95,25 95,75 50,95 5,75 5,25' fill='%230f1923' stroke='%23ff4655' stroke-width='6'/><text x='50' y='62' font-family='sans-serif' font-weight='900' font-size='38' fill='%23ff4655' text-anchor='middle'>AJ</text></svg>">
-
-  <!-- Google Fonts: Rajdhani, Teko, Inter -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f2">
+  <meta name="description" content="Abhinav Jha — Computer Science and Emerging Technologies student, software projects, and S&AI open-source contributions.">
+  <title>Abhinav Jha — Software Engineering Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Rajdhani:wght@500;600;700&family=Teko:wght@500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/themes.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body class="theme-valorant">
-
-  <!-- Custom Crosshair Cursor -->
-  <div id="custom-cursor" class="custom-cursor">
-    <div class="cursor-dot"></div>
-    <div class="cursor-crosshair cross-top"></div>
-    <div class="cursor-crosshair cross-bottom"></div>
-    <div class="cursor-crosshair cross-left"></div>
-    <div class="cursor-crosshair cross-right"></div>
-  </div>
-
-  <!-- Ambient Canvas Background -->
-  <canvas id="ambient-canvas"></canvas>
-
-  <!-- Top Tactical HUD Bar -->
-  <header class="tactical-hud" id="main-header">
-    <div class="hud-container">
-      <div class="brand-zone">
-        <a href="#hero" class="brand-logo" id="nav-brand">
-          <span class="brand-tag">PROTOCOL</span>
-          <span class="brand-name">AJ // 09</span>
-        </a>
-        <div class="status-indicator">
-          <span class="status-pulse"></span>
-          <span class="status-text">NST PUNE • DEPLOYED</span>
-        </div>
-      </div>
-
-      <nav class="hud-nav" id="hud-nav">
-        <ul class="nav-links">
-          <li><a href="#intel" class="nav-link" id="nav-link-intel"><span class="nav-idx">//01</span> INTEL</a></li>
-          <li><a href="#arsenal" class="nav-link" id="nav-link-arsenal"><span class="nav-idx">//02</span> ARSENAL</a></li>
-          <li><a href="#trophies" class="nav-link" id="nav-link-trophies"><span class="nav-idx">//03</span> TROPHIES</a></li>
-          <li><a href="#terminal-section" class="nav-link" id="nav-link-terminal"><span class="nav-idx">//04</span> TERMINAL</a></li>
-          <li><a href="#minigame-section" class="nav-link" id="nav-link-minigame"><span class="nav-idx">//05</span> ARENA</a></li>
-          <li><a href="#contact" class="nav-link" id="nav-link-contact"><span class="nav-idx">//06</span> CONTACT</a></li>
-        </ul>
-      </nav>
-
-      <div class="hud-controls">
-        <!-- Dual Mode Switcher -->
-        <button id="theme-toggle-btn" class="hud-btn theme-toggle" title="Switch Theme (Valorant / Football)" aria-label="Toggle Theme">
-          <span class="toggle-mode-icon" id="theme-icon">⚡</span>
-          <span class="toggle-mode-label" id="theme-label">VALORANT</span>
-        </button>
-
-        <!-- Audio SFX Toggle -->
-        <button id="audio-toggle-btn" class="hud-btn audio-toggle" title="Toggle Sound FX" aria-label="Toggle Sound Effects">
-          <svg class="audio-icon audio-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
-          </svg>
-          <svg class="audio-icon audio-off" style="display:none;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-            <line x1="23" y1="9" x2="17" y2="15"></line>
-            <line x1="17" y1="9" x2="23" y2="15"></line>
-          </svg>
-          <span class="audio-label">SFX: ON</span>
-        </button>
-
-        <!-- Mobile Menu Toggle -->
-        <button id="mobile-menu-btn" class="hud-btn mobile-menu-btn" aria-label="Toggle Menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Abhinav Jha, home">AJ<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contributions">S&amp;AI contributions</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
   </header>
 
-  <main>
-    <!-- HERO SECTION -->
-    <section class="hero-section" id="hero">
-      <div class="hero-backdrop-grid"></div>
-      <div class="hero-container">
-        
-        <!-- Left: Hero Intel & Kinetic Typography -->
-        <div class="hero-intel">
-          <div class="tactical-badge-group">
-            <span class="tactical-pill pill-primary" id="hero-pill-status">
-              <span class="dot"></span> AGENT PROFILE // ACTIVE
-            </span>
-            <span class="tactical-pill pill-secondary">
-              NST PUNE • CS & AI
-            </span>
-          </div>
-
-          <div class="hero-title-wrapper">
-            <span class="hero-callsign">// CALLSIGN:</span>
-            <h1 class="hero-name" id="hero-name">
-              ABHINAV <span class="highlight-surname">JHA</span>
-            </h1>
-          </div>
-
-          <div class="hero-roles-ticker">
-            <div class="ticker-item"><span class="ticker-bullet">◆</span> TOP 2,500 VALORANT APEX TIER</div>
-            <div class="ticker-item"><span class="ticker-bullet">◆</span> NATIONAL FOOTBALL TRIALIST</div>
-            <div class="ticker-item"><span class="ticker-bullet">◆</span> DISTRICT CHAMPION & STATE 4TH</div>
-            <div class="ticker-item"><span class="ticker-bullet">◆</span> PYTHON • CLI • SQL ARCHITECT</div>
-          </div>
-
-          <p class="hero-bio">
-            Forged in high-stakes tactical esports and elite athletic football competitions, translating lightning-fast situational awareness, high-pressure execution, and relentless discipline into software engineering and computational mastery at <strong class="text-accent">Newton School of Technology, Pune</strong>.
-          </p>
-
-          <div class="hero-action-row">
-            <a href="#arsenal" class="tactical-btn btn-primary" id="btn-inspect-arsenal">
-              <span class="btn-bracket">[</span>
-              <span class="btn-text">INSPECT ARSENAL</span>
-              <span class="btn-bracket">]</span>
-            </a>
-            <a href="#terminal-section" class="tactical-btn btn-secondary" id="btn-launch-terminal">
-              <span class="btn-icon">⚡</span>
-              <span class="btn-text">LAUNCH CLI</span>
-            </a>
-            <a href="#minigame-section" class="tactical-btn btn-ghost" id="btn-play-arena">
-              <span class="btn-icon">🎯</span>
-              <span class="btn-text">TEST REACTION</span>
-            </a>
-          </div>
-
-          <!-- Quick Metrics Bar -->
-          <div class="hero-quick-metrics">
-            <div class="metric-card">
-              <div class="metric-val" id="metric-rank">#2,500</div>
-              <div class="metric-label">VALORANT LEADERBOARD</div>
-            </div>
-            <div class="metric-divider"></div>
-            <div class="metric-card">
-              <div class="metric-val" id="metric-trials">NATIONAL</div>
-              <div class="metric-label">FOOTBALL TRIALS SELECT</div>
-            </div>
-            <div class="metric-divider"></div>
-            <div class="metric-card">
-              <div class="metric-val" id="metric-trophies">1ST / 4TH</div>
-              <div class="metric-label">DISTRICT GOLD / STATE</div>
-            </div>
-          </div>
+  <main id="main">
+    <section class="hero section-wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE &amp; EMERGING TECHNOLOGIES · PUNE, INDIA</p>
+        <h1>Building useful<br><span>things with code.</span></h1>
+        <p class="hero-lede">I’m Abhinav Jha, a first-year Computer Science &amp; Emerging Technologies student at Newton School of Technology. I work across Python, databases, command-line tools, and open-source documentation.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/Abhinav-Jha07" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
         </div>
+      </div>
+      <aside class="hero-card" aria-label="Portfolio overview">
+        <div class="card-top"><span>PROFILE / 01</span><span>2026</span></div>
+        <div class="monogram">A<span>J</span></div>
+        <div class="card-bottom"><strong>Abhinav Jha</strong><span>Student · Builder · Contributor</span></div>
+        <span class="orbit orbit-one" aria-hidden="true"></span><span class="orbit orbit-two" aria-hidden="true"></span>
+      </aside>
+      <div class="hero-meta"><span>01 — 06</span><span>PORTFOLIO / SELECTED WORK</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
 
-        <!-- Right: 3D Holographic Player / Agent Card -->
-        <div class="hero-card-col">
-          <div class="hologram-card-container" id="holo-card-container">
-            <div class="holo-card" id="holo-card">
-              <div class="holo-glare"></div>
-              
-              <!-- Card Top Header -->
-              <div class="holo-header">
-                <div class="holo-ovr-box">
-                  <span class="holo-ovr-num">94</span>
-                  <span class="holo-ovr-pos" id="card-pos-tag">DUELIST // STRIKER</span>
-                </div>
-                <div class="holo-meta">
-                  <div class="holo-origin">NST PUNE</div>
-                  <div class="holo-class" id="card-theme-subtitle">TACTICAL HYBRID</div>
-                </div>
-              </div>
-
-              <!-- Card Media Viewport -->
-              <div class="holo-image-frame">
-                <img src="assets/avatar.jpg" alt="Abhinav Jha - Valorant & Football Hybrid" class="holo-avatar-img" id="holo-avatar">
-                <div class="holo-frame-scanlines"></div>
-                <div class="holo-corner corner-tl"></div>
-                <div class="holo-corner corner-tr"></div>
-                <div class="holo-corner corner-bl"></div>
-                <div class="holo-corner corner-br"></div>
-              </div>
-
-              <!-- Card Name Banner -->
-              <div class="holo-name-plate">
-                <h2 class="holo-card-name">ABHINAV JHA</h2>
-                <div class="holo-card-subtitle">NEWTON SCHOOL OF TECHNOLOGY</div>
-              </div>
-
-              <!-- Card Stats Matrix -->
-              <div class="holo-stats-grid">
-                <div class="stat-cell">
-                  <span class="stat-num">98</span>
-                  <span class="stat-name">AIM / PRECISION</span>
-                </div>
-                <div class="stat-cell">
-                  <span class="stat-num">94</span>
-                  <span class="stat-name">PACE / AGILITY</span>
-                </div>
-                <div class="stat-cell">
-                  <span class="stat-num">93</span>
-                  <span class="stat-name">PYTHON LOGIC</span>
-                </div>
-                <div class="stat-cell">
-                  <span class="stat-num">91</span>
-                  <span class="stat-name">TACTICAL IQ</span>
-                </div>
-                <div class="stat-cell">
-                  <span class="stat-num">89</span>
-                  <span class="stat-name">SQL QUERYING</span>
-                </div>
-                <div class="stat-cell">
-                  <span class="stat-num">92</span>
-                  <span class="stat-name">CLI MASTERY</span>
-                </div>
-              </div>
-
-              <!-- Card Footer Badges -->
-              <div class="holo-footer-tags">
-                <span class="holo-tag" id="tag-badge-1">⚡ VALORANT TOP 2.5K</span>
-                <span class="holo-tag" id="tag-badge-2">⚽ NATIONAL TRIALIST</span>
-              </div>
-            </div>
-          </div>
-          <div class="card-interaction-hint">
-            <span class="hint-icon">✧</span> MOVE CURSOR TO TILT HOLOGRAPHIC CARD
-          </div>
-        </div>
-
+    <section class="content-section section-wrap" id="about">
+      <div class="section-label"><span>01</span><span>ABOUT ME</span></div>
+      <div class="section-content">
+        <h2>Curious about how<br>software works.</h2>
+        <p class="body-large">I’m a first-year Computer Science &amp; Emerging Technologies student at Newton School of Technology in Pune, where I expect to graduate in 2030. My current work focuses on Python programming, Git workflows, command-line tooling, SQL, and practical software engineering. Through S&amp;AI, I have submitted ten pull requests that improve Git learning material with reproducible examples and verification scripts. I’m looking for software engineering internships and collaborative projects where I can keep building and learn from practical feedback.</p>
       </div>
     </section>
 
-    <!-- INTEL / DOSSIER SECTION -->
-    <section class="content-section" id="intel">
-      <div class="section-container">
-        <div class="section-header">
-          <div class="section-code">// 01. CLASSIFIED DOSSIER</div>
-          <h2 class="section-title">ORIGINS & SCOUTING REPORT</h2>
-          <div class="section-line"></div>
-        </div>
-
-        <div class="intel-grid">
-          <!-- Main Dossier Story -->
-          <div class="intel-card dossier-main">
-            <div class="dossier-stamp" id="dossier-stamp">VERIFIED // COMPETITOR</div>
-            <h3 class="intel-headline">The Convergence of Tactical Reflexes and Engineering Grit</h3>
-            <p>
-              In elite competitive <strong>Valorant</strong> (grinding into the global Top 2,500), victory demands millisecond reaction time, predictive utility placement, and an unshakeable mindset during high-pressure clutch situations. On the <strong>football pitch</strong>, representing my district to gold victory, competing for 4th place at the state level, and earning a selection for National trials demanded relentless stamina, spatial vision, and unyielding team leadership.
-            </p>
-            <p>
-              Today, I channel that exact competitive fire into software engineering at <strong>Newton School of Technology (Pune)</strong>. Writing high-performance <strong>Python</strong> pipelines, automating dev environments with <strong>CLI</strong> mastery, and engineering scalable relational schemas with <strong>SQL</strong> aren't just coursework—they are the digital arena where I strive for technical excellence.
-            </p>
-
-            <div class="dossier-attributes">
-              <div class="attribute-row">
-                <span class="attr-label">MINDSET:</span>
-                <span class="attr-value">High-Pressure Execution, Fast Adaptive Learning, Relentless Work Ethic</span>
-              </div>
-              <div class="attribute-row">
-                <span class="attr-label">TACTICAL ROLES:</span>
-                <span class="attr-value">Duelist / In-Game Strategist (Valorant) • Striker / Playmaker (Pitch)</span>
-              </div>
-              <div class="attribute-row">
-                <span class="attr-label">ACADEMIC SQUAD:</span>
-                <span class="attr-value">Newton School of Technology (NST Pune)</span>
-              </div>
-              <div class="attribute-row">
-                <span class="attr-label">ROOTS:</span>
-                <span class="attr-value">Shree Swaminarayan Gurukul Chala, Vapi (Class of 12th)</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Education Timeline Cards -->
-          <div class="intel-card education-track">
-            <h3 class="intel-headline"><span class="headline-icon">🎓</span> ACADEMIC JOURNEY</h3>
-            
-            <div class="timeline-list">
-              <div class="timeline-item current">
-                <div class="timeline-dot"></div>
-                <div class="timeline-time">CURRENT // UNDERGRAD</div>
-                <h4 class="timeline-title">Newton School of Technology, Pune</h4>
-                <div class="timeline-subtitle">Computer Science & Emerging Technologies</div>
-                <p class="timeline-desc">
-                  Immersed in cutting-edge software engineering, algorithmic computing, AI foundations, and full-stack architecture alongside top tech minds in Pune.
-                </p>
-                <div class="timeline-tags">
-                  <span class="sub-tag">Tech Core</span>
-                  <span class="sub-tag">Python Systems</span>
-                  <span class="sub-tag">Data & SQL</span>
-                </div>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-time">COMPLETED // CLASS 12</div>
-                <h4 class="timeline-title">Shree Swaminarayan Gurukul Chala, Vapi</h4>
-                <div class="timeline-subtitle">Higher Secondary Schooling</div>
-                <p class="timeline-desc">
-                  Built foundational discipline, mental fortitude, and competitive sports excellence in football while excelling academically.
-                </p>
-                <div class="timeline-tags">
-                  <span class="sub-tag">Vapi, Gujarat</span>
-                  <span class="sub-tag">Gurukul Discipline</span>
-                  <span class="sub-tag">Athletic Excellence</span>
-                </div>
-              </div>
-            </div>
-          </div>
+    <section class="content-section section-wrap tinted" id="skills">
+      <div class="section-label"><span>02</span><span>SKILLS</span></div>
+      <div class="section-content">
+        <h2>Skills, with<br>work to back them.</h2>
+        <div class="skill-groups">
+          <article class="skill-group"><div class="skill-heading"><span>01 / PROGRAMMING</span><span>01 PROJECT</span></div><h3>Python</h3><p>Used for the PC Store order and payment workflow.</p><div class="skill-links"><a href="#project-pc-store">PC Store ↗</a></div></article>
+          <article class="skill-group"><div class="skill-heading"><span>02 / DATA</span><span>01 PROJECT</span></div><h3>MySQL · SQL</h3><p>Relational tables and SQL queries for components, orders, customer records, and payments.</p><div class="skill-links"><a href="#project-pc-store">PC Store ↗</a></div></article>
+          <article class="skill-group"><div class="skill-heading"><span>03 / DEVELOPER WORKFLOW</span><span>10 PULL REQUESTS</span></div><h3>Git · Shell · Documentation</h3><p>Git branching, commits, rebasing, recovery, and fork synchronization, documented with reproducible checks.</p><div class="skill-links"><a href="#contributions">S&amp;AI pull requests ↗</a></div></article>
+          <article class="skill-group"><div class="skill-heading"><span>04 / GUI</span><span>01 PROJECT</span></div><h3>Tkinter</h3><p>A Tkinter interface is also present in the PC Store repository.</p><div class="skill-links"><a href="#project-pc-store">PC Store ↗</a></div></article>
         </div>
       </div>
     </section>
 
-    <!-- ARSENAL / SKILLS LOADOUT SECTION -->
-    <section class="content-section" id="arsenal">
-      <div class="section-container">
-        <div class="section-header">
-          <div class="section-code">// 02. COMBAT LOADOUT</div>
-          <h2 class="section-title">TECHNICAL ARSENAL & WEAPONRY</h2>
-          <div class="section-line"></div>
-        </div>
-
-        <!-- Skills Category Tabs -->
-        <div class="arsenal-grid">
-          
-          <!-- Skill Card: Python -->
-          <div class="arsenal-card" id="card-python" data-skill="python">
-            <div class="arsenal-card-glow"></div>
-            <div class="arsenal-header">
-              <span class="weapon-category">PRIMARY WEAPON // HEAVY LOGIC</span>
-              <span class="weapon-tier">TIER: RADIANT</span>
-            </div>
-            <div class="arsenal-icon-box">
-              <svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"></path>
-                <path d="M7 10h4v4H7z"></path>
-                <path d="M13 10h4v4h-4z"></path>
-                <path d="M9 7h6"></path>
-                <path d="M9 17h6"></path>
-              </svg>
-            </div>
-            <h3 class="arsenal-name">PYTHON</h3>
-            <p class="arsenal-desc">
-              Precision automation, backend computational algorithms, scripting pipelines, and analytical processing with clean, expressive syntax.
-            </p>
-            <div class="skill-meter">
-              <div class="meter-info">
-                <span>MASTERY LEVEL</span>
-                <span class="meter-pct">92%</span>
-              </div>
-              <div class="meter-bar"><div class="meter-fill" style="width: 92%;"></div></div>
-            </div>
-            <div class="arsenal-perks">
-              <span class="perk-badge">Algorithms</span>
-              <span class="perk-badge">Automation Scripts</span>
-              <span class="perk-badge">Data Processing</span>
-              <span class="perk-badge">Object-Oriented Logic</span>
-            </div>
-            <button class="inspect-btn" onclick="inspectSkill('python')">INSPECT CODE SNIPPET ➔</button>
-          </div>
-
-          <!-- Skill Card: Command Line Interface (CLI) -->
-          <div class="arsenal-card" id="card-cli" data-skill="cli">
-            <div class="arsenal-card-glow"></div>
-            <div class="arsenal-header">
-              <span class="weapon-category">TACTICAL SIDEARM // RAPID STRIKE</span>
-              <span class="weapon-tier">TIER: RADIANT</span>
-            </div>
-            <div class="arsenal-icon-box">
-              <svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <polyline points="4 17 10 11 4 5"></polyline>
-                <line x1="12" y1="19" x2="20" y2="19"></line>
-              </svg>
-            </div>
-            <h3 class="arsenal-name">CLI & SHELL</h3>
-            <p class="arsenal-desc">
-              High-velocity command-line operations, Bash & Zsh workflows, Git version control, environment tuning, and seamless Unix pipeline mastery.
-            </p>
-            <div class="skill-meter">
-              <div class="meter-info">
-                <span>MASTERY LEVEL</span>
-                <span class="meter-pct">90%</span>
-              </div>
-              <div class="meter-bar"><div class="meter-fill" style="width: 90%;"></div></div>
-            </div>
-            <div class="arsenal-perks">
-              <span class="perk-badge">Bash / Zsh</span>
-              <span class="perk-badge">Unix Pipes & Sed/Awk</span>
-              <span class="perk-badge">Git & Versioning</span>
-              <span class="perk-badge">DevOps Workflow</span>
-            </div>
-            <button class="inspect-btn" onclick="inspectSkill('cli')">INSPECT CODE SNIPPET ➔</button>
-          </div>
-
-          <!-- Skill Card: SQL -->
-          <div class="arsenal-card" id="card-sql" data-skill="sql">
-            <div class="arsenal-card-glow"></div>
-            <div class="arsenal-header">
-              <span class="weapon-category">DATA ARTILLERY // STRUCTURED INTEL</span>
-              <span class="weapon-tier">TIER: ELITE</span>
-            </div>
-            <div class="arsenal-icon-box">
-              <svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-              </svg>
-            </div>
-            <h3 class="arsenal-name">SQL & DATABASES</h3>
-            <p class="arsenal-desc">
-              Architecting relational schemas, building complex multi-table joins, subqueries, data integrity constraints, and query optimization.
-            </p>
-            <div class="skill-meter">
-              <div class="meter-info">
-                <span>MASTERY LEVEL</span>
-                <span class="meter-pct">88%</span>
-              </div>
-              <div class="meter-bar"><div class="meter-fill" style="width: 88%;"></div></div>
-            </div>
-            <div class="arsenal-perks">
-              <span class="perk-badge">Relational Schemas</span>
-              <span class="perk-badge">Complex Joins</span>
-              <span class="perk-badge">Aggregations & Grouping</span>
-              <span class="perk-badge">Query Indexing</span>
-            </div>
-            <button class="inspect-btn" onclick="inspectSkill('sql')">INSPECT CODE SNIPPET ➔</button>
-          </div>
-
-        </div>
-
-        <!-- Dynamic Code / Skill Inspector Modal/Drawer -->
-        <div class="skill-inspector-box" id="skill-inspector" style="display: none;">
-          <div class="inspector-header">
-            <span class="inspector-title" id="inspector-title">TACTICAL SNIPPET // PYTHON</span>
-            <button class="close-inspector-btn" onclick="closeInspector()" aria-label="Close Inspector">✕</button>
-          </div>
-          <pre class="inspector-code"><code id="inspector-code-content"># Loading...</code></pre>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- TROPHIES & ACHIEVEMENTS SECTION -->
-    <section class="content-section" id="trophies">
-      <div class="section-container">
-        <div class="section-header">
-          <div class="section-code">// 03. TROPHY CABINET</div>
-          <h2 class="section-title">COMPETITIVE TRIUMPHS & RANKINGS</h2>
-          <div class="section-line"></div>
-        </div>
-
-        <div class="trophies-layout">
-          <!-- Left: Big Trophy Emblem Card -->
-          <div class="trophy-emblem-card">
-            <div class="emblem-wrapper custom-trophy-display">
-              <div class="trophy-orbital-ring ring-1"></div>
-              <div class="trophy-orbital-ring ring-2"></div>
-              <div class="trophy-svg-container">
-                <svg viewBox="0 0 200 200" class="trophy-vector" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Outer Shield Background -->
-                  <polygon points="100,10 180,45 180,125 100,190 20,125 20,45" fill="#09121d" stroke="var(--accent-primary)" stroke-width="3" opacity="0.9" />
-                  <polygon points="100,20 170,50 170,120 100,178 30,120 30,50" fill="#0d1826" stroke="var(--accent-secondary)" stroke-width="1.5" stroke-dasharray="4 3" />
-                  
-                  <!-- Glowing Radianite Wings (Esports) -->
-                  <path d="M40 75 L15 50 L35 95 L18 115 L50 125 Z" fill="url(#radianite-grad-left)" opacity="0.85" />
-                  <path d="M160 75 L185 50 L165 95 L182 115 L150 125 Z" fill="url(#radianite-grad-right)" opacity="0.85" />
-
-                  <!-- Football & Trophy Cup -->
-                  <path d="M68 62 L132 62 L126 112 C126 128 114 138 100 138 C86 138 74 128 74 112 Z" fill="url(#gold-cup-grad)" stroke="#ffd700" stroke-width="2" />
-                  <!-- Trophy Handles -->
-                  <path d="M68 70 C50 70 50 100 72 104" stroke="#ffd700" stroke-width="3" fill="none" stroke-linecap="round" />
-                  <path d="M132 70 C150 70 150 100 128 104" stroke="#ffd700" stroke-width="3" fill="none" stroke-linecap="round" />
-                  <!-- Trophy Stem & Base -->
-                  <rect x="94" y="138" width="12" height="20" fill="#ffd700" />
-                  <polygon points="76,158 124,158 130,168 70,168" fill="#d4af37" stroke="#ffd700" stroke-width="1.5" />
-                  
-                  <!-- Soccer Ball Icon in Trophy Center -->
-                  <circle cx="100" cy="88" r="16" fill="#ffffff" stroke="#111" stroke-width="1.5" />
-                  <polygon points="100,80 108,86 105,94 95,94 92,86" fill="#111111" />
-                  <line x1="100" y1="80" x2="100" y2="72" stroke="#111" stroke-width="1.2" />
-                  <line x1="108" y1="86" x2="115" y2="84" stroke="#111" stroke-width="1.2" />
-                  <line x1="105" y1="94" x2="111" y2="100" stroke="#111" stroke-width="1.2" />
-                  <line x1="95" y1="94" x2="89" y2="100" stroke="#111" stroke-width="1.2" />
-                  <line x1="92" y1="86" x2="85" y2="84" stroke="#111" stroke-width="1.2" />
-
-                  <!-- Star Crest Atop -->
-                  <polygon points="100,32 103,40 111,40 104,45 107,53 100,48 93,53 96,45 89,40 97,40" fill="#ffd700" />
-
-                  <!-- Gradients -->
-                  <defs>
-                    <linearGradient id="gold-cup-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stop-color="#fff099" />
-                      <stop offset="50%" stop-color="#ffd700" />
-                      <stop offset="100%" stop-color="#b8860b" />
-                    </linearGradient>
-                    <linearGradient id="radianite-grad-left" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stop-color="var(--accent-primary)" />
-                      <stop offset="100%" stop-color="var(--accent-secondary)" />
-                    </linearGradient>
-                    <linearGradient id="radianite-grad-right" x1="100%" y1="0%" x2="0%" y2="100%">
-                      <stop offset="0%" stop-color="var(--accent-primary)" />
-                      <stop offset="100%" stop-color="var(--accent-secondary)" />
-                    </linearGradient>
-                  </defs>
-                </svg>
-              </div>
-              <div class="emblem-glow"></div>
-            </div>
-            <div class="emblem-details">
-              <div class="emblem-tag">DUAL-DISCIPLINE CHAMPION</div>
-              <h3 class="emblem-title">ATHLETIC & ESPORTS HONORS</h3>
-              <p class="emblem-desc">
-                From high-intensity physical tournaments on national turf to the top 0.05% of global tactical shooter leaderboards, excellence is a forged standard.
-              </p>
-              <div class="emblem-stat-chips">
-                <span class="chip-item gold">🏆 DISTRICT GOLD</span>
-                <span class="chip-item blue">⭐ NATIONAL TRIALS</span>
-                <span class="chip-item bronze">🎖️ STATE 4TH</span>
-                <span class="chip-item red">⚡ TOP 2500 APEX</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Trophies Grid -->
-          <div class="trophy-cards-grid">
-            
-            <!-- Trophy 1: District Football Champion -->
-            <div class="trophy-item gold-tier">
-              <div class="trophy-badge">🏆 1ST PLACE GOLD</div>
-              <div class="trophy-category">FOOTBALL // DISTRICT LEVEL</div>
-              <h4 class="trophy-title">District Football Championship Winner</h4>
-              <p class="trophy-summary">
-                Led the squad through intense knockout rounds, dominating key midfield and attacking plays to capture the 1st place District Trophy.
-              </p>
-              <div class="trophy-stat-pill">GOLD MEDALIST • CHAMPIONS</div>
-            </div>
-
-            <!-- Trophy 2: National Football Trials -->
-            <div class="trophy-item elite-tier">
-              <div class="trophy-badge">⭐ ELITE SCOUT POOL</div>
-              <div class="trophy-category">FOOTBALL // NATIONAL LEVEL</div>
-              <h4 class="trophy-title">Selected for National Football Trials</h4>
-              <p class="trophy-summary">
-                Scouted and hand-picked among hundreds of standout players for national trials, undergoing premier physical, tactical, and technical assessment.
-              </p>
-              <div class="trophy-stat-pill">NATIONAL SELECTION • ALL-INDIA POOL</div>
-            </div>
-
-            <!-- Trophy 3: State Football Championship 4th -->
-            <div class="trophy-item bronze-tier">
-              <div class="trophy-badge">🎖️ 4TH IN STATES</div>
-              <div class="trophy-category">FOOTBALL // STATE LEVEL</div>
-              <h4 class="trophy-title">State Football Championship Semi-Finalist</h4>
-              <p class="trophy-summary">
-                Battled against top regional academies and district powerhouses across the entire state, clinching a prestigious 4th rank finish.
-              </p>
-              <div class="trophy-stat-pill">TOP 4 FINISH • STATE CHAMPIONSHIP</div>
-            </div>
-
-            <!-- Trophy 4: Valorant Top 2500 -->
-            <div class="trophy-item radiant-tier">
-              <div class="trophy-badge">⚡ TOP 2,500 GLOBAL</div>
-              <div class="trophy-category">VALORANT // ESPORTS APEX</div>
-              <h4 class="trophy-title">Top 2500 Peak Competitive Ranking</h4>
-              <p class="trophy-summary">
-                Ascended to the highest echelon of competitive tactical FPS gaming. Demanded precise micro-adjustments, clutch round-winning frags, and strategic squad shot-calling.
-              </p>
-              <div class="trophy-stat-pill">TOP 0.05% PLAYERBASE • IMMORTAL/RADIANT</div>
-            </div>
-
-          </div>
+    <section class="content-section section-wrap" id="contributions">
+      <div class="section-label"><span>03</span><span>S&amp;AI OPEN-SOURCE</span></div>
+      <div class="section-content">
+        <div class="section-title-row"><div><p class="eyebrow">S-AI-PROJECTS / FIRST-CONTRIBUTIONS</p><h2>Ten focused changes<br>to Git learning material.</h2></div><a class="text-link" href="https://github.com/S-AI-Projects/first-contributions" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a></div>
+        <p class="section-intro">Each pull request updates a Git workflow lesson and adds a local check that makes the behavior reproducible. The links below are the submitted PRs; GitHub is the source of truth for their current review status.</p>
+        <div class="pr-list">
+          <article class="pr-item"><span class="pr-id">R03-T001</span><div><h3>Make the undoing-a-commit example reproducible</h3><p>Added a temporary-repository reset walkthrough and checks in two repositories. The verification makes the resulting refs, index, and working tree explicit.</p></div><a href="https://github.com/S-AI-Projects/first-contributions/pull/81" target="_blank" rel="noreferrer" aria-label="Open pull request R03-T001">PR #81 ↗</a></article>
+          <article class="pr-item"><span class="pr-id">R03-T002</span><div><h3>Show the squashing-commits state transition</h3><p>Added before-and-after ref, index, and working-tree diagrams, plus a check of the resulting commit tree and refs. This clarifies what squash changes and preserves.</p></div><a href="https://github.com/S-AI-Projects/first-contributions/pull/82" target="_blank" rel="noreferrer" aria-label="Open pull request R03-T002">PR #82 ↗</a></article>
+          <article class="pr-item"><span class="pr-id">R03-T003</span><div><h3>Teach recovery after rebasing the wrong branch</h3><p>Documented restoring the original topic commit and tree from ORIG_HEAD, with a temporary-repository check. This gives learners a concrete recovery path after a mistaken rebase.</p></div><a href="https://github.com/S-AI-Projects/first-contributions/pull/83" target="_blank" rel="noreferrer" aria-label="Open pull request R03-T003">PR #83 ↗</a></article>
+          <article class="pr-item"><span class="pr-id">R03-T004</span><div><h3>Clarify local branch deletion behavior</h3><p>Explained current-branch and unmerged-branch behavior and checked that only the intended local ref is deleted. This helps avoid deleting the wrong branch.</p></div><a href="https://github.com/S-AI-Projects/first-contributions/pull/84" target="_blank" rel="noreferrer" aria-label="Open pull request R03-T004">PR #84 ↗</a></article>
+          <article class="pr-item"><span class="pr-id">R03-T005</span><div><h3>Handle paths with spaces when configuring Git</h3><p>Added quoted-path examples and checks for exact staged paths and repository-local identity settings. This prevents path splitting and keeps identity changes scoped to one repository.</p></div><a href="https://github.com/S-AI-Projects/first-contributions/pull/85" target="_blank" rel="noreferrer" aria-label="Open pull request R03-T005">PR #85 ↗</a></article>
+          <article class="pr-item"><span class="pr-id">R03-T006</span><div><h3>Compare two ways to sync a fork</h3><p>Compared fetch plus rebase with pull --rebase and checked that both reach the upstream tip while retaining local commits. This makes the trade-offs testable.</p></div><a href="https://github.com/S-AI-Projects/first-contributions/pull/86" target="_blank" rel="noreferrer" aria-label="Open pull request R03-T006">PR #86 ↗</a></article>
+          <article class="pr-item"><span class="pr-id">R03-T007</span><div><h3>Explain a branch-switch failure when moving a commit</h3><p>Reproduced Git’s overwrite-protection failure and documented how stashing enables a safe switch and restoration. The check confirms the recovery workflow.</p></div><a href="https://github.com/S-AI-Projects/first-contributions/pull/87" target="_blank" rel="noreferrer" aria-label="Open pull request R03-T007">PR #87 ↗</a></article>
+          <article class="pr-item"><span class="pr-id">R03-T008</span><div><h3>Make the amend example executable as a check</h3><p>Ran the documented amend sequence and verified the replacement commit, preserved parent, content, and clean state. This guards the lesson against examples that no longer work.</p></div><a href="https://github.com/S-AI-Projects/first-contributions/pull/88" target="_blank" rel="noreferrer" aria-label="Open pull request R03-T008">PR #88 ↗</a></article>
+          <article class="pr-item"><span class="pr-id">R03-T009</span><div><h3>State fork-sync prerequisites explicitly</h3><p>Added a preflight checklist and local-only identity setup, checking branch, working-tree, remote, and config state. This catches setup problems before sync commands run.</p></div><a href="https://github.com/S-AI-Projects/first-contributions/pull/89" target="_blank" rel="noreferrer" aria-label="Open pull request R03-T009">PR #89 ↗</a></article>
+          <article class="pr-item"><span class="pr-id">R03-T010</span><div><h3>Add a Gitflow prediction-and-verification exercise</h3><p>Asked readers to predict develop-branch creation and push behavior, then verify refs, tracking, index, and working tree locally. This connects the conceptual model to observable Git state.</p></div><a href="https://github.com/S-AI-Projects/first-contributions/pull/90" target="_blank" rel="noreferrer" aria-label="Open pull request R03-T010">PR #90 ↗</a></article>
         </div>
       </div>
     </section>
 
-    <!-- INTERACTIVE TERMINAL SECTION -->
-    <section class="content-section" id="terminal-section">
-      <div class="section-container">
-        <div class="section-header">
-          <div class="section-code">// 04. DIRECT SHELL ACCESS</div>
-          <h2 class="section-title">ABHINAV-SH INTERACTIVE TERMINAL</h2>
-          <div class="section-line"></div>
+    <section class="content-section section-wrap tinted" id="projects">
+      <div class="section-label"><span>04</span><span>PROJECTS</span></div>
+      <div class="section-content">
+        <p class="eyebrow">SELECTED TECHNICAL WORK</p><h2>Small systems.<br>Clear purpose.</h2>
+        <div class="project-grid">
+          <article class="project-card" id="project-pc-store">
+            <div class="project-top"><span>01 / PYTHON + DATABASES</span><span>PERSONAL PROJECT</span></div>
+            <h3>PC Store order workflow</h3>
+            <p class="project-problem"><strong>Problem</strong> A small PC-building store needs a way to browse components, record customer orders, and capture payment choices.</p>
+            <p><strong>Solution &amp; architecture</strong> A Python menu dispatches to component browsing, order entry, customer capture, and payment functions. The app reads and writes component, order, customer, and payment records through MySQL Connector.</p>
+            <div class="stack"><span>Python</span><span>MySQL</span><span>SQL</span><span>CLI</span><span>Tkinter variant</span></div>
+            <p class="project-role"><strong>My contribution</strong> The repository has an initial commit by Abhinav containing the order and payment workflow, together with a separate Tkinter version.</p>
+            <a class="project-link" href="https://github.com/Abhinav-Jha07/PC_Store" target="_blank" rel="noreferrer">View repository and source ↗</a>
+          </article>
+          <article class="project-card" id="project-smart-park">
+            <div class="project-top"><span>02 / SMART PARKING</span><span>TEAM CONCEPT · IN PROGRESS</span></div>
+            <h3>Smart Park</h3>
+            <p class="project-problem"><strong>Problem</strong> Drivers entering a busy lot may circle or wait without knowing which spaces are free, wasting time and adding traffic and emissions.</p>
+            <p><strong>Proposed solution &amp; architecture</strong> A sensor at each bay reports occupancy to an ESP32 or Arduino controller. The controller tracks free and occupied spaces, selects a nearby available bay, and updates an entrance display and a web dashboard; the concept also provides a route to the assigned space.</p>
+            <div class="stack"><span>ESP32 / Arduino</span><span>IR or ultrasonic sensors</span><span>Arduino IDE</span><span>Web dashboard concept</span><span>Lovable prototype</span></div>
+            <p><strong>Feasibility</strong> The pitch proposes starting with one bay, calibrating the sensors, and expanding only after occupancy reporting works reliably. It flags sensor placement, Wi-Fi, and power as risks, with calibration and a stable supply as mitigations.</p>
+            <p class="project-role"><strong>My contribution</strong> I did most of the work on this NST Vanguards team concept, including shaping the problem and proposed solution. The project is still in progress; implementation and public repository/demo are not ready yet.</p>
+            <p class="project-link project-status">Project pitch and architecture are described in the team deck; no public code repository is available yet.</p>
+          </article>
         </div>
-
-        <div class="terminal-shell-wrapper">
-          <div class="terminal-chrome">
-            <div class="chrome-dots">
-              <span class="dot-red"></span>
-              <span class="dot-yellow"></span>
-              <span class="dot-green"></span>
-            </div>
-            <div class="chrome-title">abhinav@nst-pune: ~/portfolio (zsh)</div>
-            <div class="chrome-actions">
-              <span class="chrome-tag">VALORANT-CLI v2.4</span>
-            </div>
-          </div>
-
-          <!-- Quick Command Chips for Mobile & Fast Testing -->
-          <div class="terminal-quick-chips">
-            <span class="chip-label">Quick Run:</span>
-            <button class="cmd-chip" data-cmd="help">help</button>
-            <button class="cmd-chip" data-cmd="skills">skills</button>
-            <button class="cmd-chip" data-cmd="football">football</button>
-            <button class="cmd-chip" data-cmd="valorant">valorant</button>
-            <button class="cmd-chip" data-cmd="education">education</button>
-            <button class="cmd-chip" data-cmd="whoami">whoami</button>
-            <button class="cmd-chip" data-cmd="sudo hire">sudo hire</button>
-            <button class="cmd-chip" data-cmd="clear">clear</button>
-          </div>
-
-          <div class="terminal-body" id="terminal-screen" tabindex="0">
-            <div class="terminal-output" id="terminal-history">
-              <div class="term-line banner-line">===============================================================</div>
-              <div class="term-line banner-line">  ABHINAV JHA // TACTICAL TERMINAL INTERFACE [NST PUNE NODE]   </div>
-              <div class="term-line banner-line">===============================================================</div>
-              <div class="term-line info-line">Type <span class="term-hl">'help'</span> to see available commands or click the chips above.</div>
-              <div class="term-line info-line">System Status: ONLINE | Latency: 12ms | Location: Pune, India</div>
-              <div class="term-line spacer"></div>
-            </div>
-
-            <!-- Input Prompt Line -->
-            <div class="terminal-input-row">
-              <span class="term-prompt"><span class="prompt-user">abhinav</span><span class="prompt-at">@</span><span class="prompt-host">nst-pune</span>:<span class="prompt-dir">~</span>$ </span>
-              <input type="text" id="terminal-input" class="term-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Type a command (e.g. 'help', 'skills', 'football')...">
-            </div>
-          </div>
-        </div>
+        <p class="project-note">Portfolio repository intentionally excluded from the project list.</p>
       </div>
     </section>
 
-    <!-- MINI-GAME ARENA: AIM & PENALTY REACTION LAB -->
-    <section class="content-section" id="minigame-section">
-      <div class="section-container">
-        <div class="section-header">
-          <div class="section-code">// 05. COMBAT & PITCH SIMULATOR</div>
-          <h2 class="section-title">THE REACTION ARENA</h2>
-          <div class="section-line"></div>
+    <section class="content-section section-wrap" id="education">
+      <div class="section-label"><span>05</span><span>EDUCATION &amp; ACHIEVEMENTS</span></div>
+      <div class="section-content">
+        <h2>Learning through<br>study and competition.</h2>
+        <div class="education-list">
+          <article><span class="timeline-tag">UNDERGRADUATE · YEAR 1</span><div><h3>Newton School of Technology, Pune</h3><p>Computer Science &amp; Emerging Technologies</p></div><span class="timeline-date">Expected graduation 2030</span></article>
+          <article><span class="timeline-tag">SCHOOL</span><div><h3>Shree Swaminarayan Gurukul Chala, Vapi</h3><p>Grade 10 completed</p></div><span class="timeline-date">2024</span></article>
         </div>
-
-        <div class="minigame-wrapper">
-          <div class="minigame-control-bar">
-            <div class="game-modes">
-              <button class="mode-select-btn active" id="mode-aim-btn" onclick="switchGameMode('aim')">
-                ⚡ VALORANT AIM LAB
-              </button>
-              <button class="mode-select-btn" id="mode-penalty-btn" onclick="switchGameMode('penalty')">
-                ⚽ PENALTY STRIKER
-              </button>
-            </div>
-            <div class="game-stats-hud">
-              <div class="hud-stat-box">
-                <span class="hud-stat-label">SCORE:</span>
-                <span class="hud-stat-value" id="game-score">0</span>
-              </div>
-              <div class="hud-stat-box">
-                <span class="hud-stat-label">TIME:</span>
-                <span class="hud-stat-value" id="game-timer">20s</span>
-              </div>
-              <div class="hud-stat-box">
-                <span class="hud-stat-label">AVG REACTION:</span>
-                <span class="hud-stat-value" id="game-reaction">-- ms</span>
-              </div>
-            </div>
-            <button class="tactical-btn btn-primary btn-sm" id="game-start-btn" onclick="startGame()">
-              START DRILL
-            </button>
-          </div>
-
-          <div class="canvas-game-container">
-            <canvas id="minigame-canvas" width="800" height="420"></canvas>
-            <div class="game-overlay" id="game-overlay">
-              <div class="overlay-modal">
-                <h3 class="overlay-title" id="overlay-title">TACTICAL AIM DRILL</h3>
-                <p class="overlay-text" id="overlay-desc">
-                  Click the glowing Radianite targets as fast as possible before they vanish. Test your reflexes against Abhinav's Top 2500 benchmark!
-                </p>
-                <button class="tactical-btn btn-primary" onclick="startGame()">CLICK TO ENGAGE</button>
-              </div>
-            </div>
-          </div>
-        </div>
+        <div class="achievement-panel"><div><p class="eyebrow">ATHLETICS &amp; ESPORTS</p><h3>Competition highlights</h3></div><p>District football championship: 1st place. Selected for national football trials. State football championship: 4th place. Valorant: peak rank in the top 2,500. Dates and public verification links will be added when available.</p></div>
       </div>
     </section>
 
-    <!-- CONTACT / SCOUTING TRANSMISSION SECTION -->
-    <section class="content-section" id="contact">
-      <div class="section-container">
-        <div class="section-header">
-          <div class="section-code">// 06. TRANSMISSION FREQUENCY</div>
-          <h2 class="section-title">INITIATE CONTACT // SCOUT ABHINAV</h2>
-          <div class="section-line"></div>
-        </div>
-
-        <div class="contact-grid">
-          <!-- Left: Contact Intel & Direct Channels -->
-          <div class="contact-card intel-box">
-            <h3 class="contact-card-title">SCOUTING & RECRUITMENT DESK</h3>
-            <p class="contact-lead">
-              Looking for a high-grit developer with proven competitive composure, rapid learning ability, and hands-on skills in Python, SQL, and CLI tooling? Let's connect.
-            </p>
-
-            <div class="direct-channels">
-              <div class="channel-row">
-                <div class="channel-icon">📍</div>
-                <div class="channel-info">
-                  <div class="channel-name">CURRENT BASE</div>
-                  <div class="channel-val">Newton School of Technology, Pune, India</div>
-                </div>
-              </div>
-
-              <div class="channel-row">
-                <div class="channel-icon">🏫</div>
-                <div class="channel-info">
-                  <div class="channel-name">ALMA MATER</div>
-                  <div class="channel-val">Shree Swaminarayan Gurukul Chala, Vapi</div>
-                </div>
-              </div>
-
-              <div class="channel-row">
-                <div class="channel-icon">✉️</div>
-                <div class="channel-info">
-                  <div class="channel-name">TRANSMISSION DISPATCH</div>
-                  <div class="channel-val">abhinavkumarjha@outlook.com</div>
-                </div>
-                <button class="copy-chip" onclick="copyToClipboard('abhinavkumarjha@outlook.com', this)">COPY</button>
-              </div>
-            </div>
-
-            <div class="quick-status-box">
-              <div class="status-radar-anim"></div>
-              <div>
-                <div class="status-head">ACCEPTING NEW OPPORTUNITIES</div>
-                <div class="status-sub">Internships • Hackathons • Competitive Squads • Projects</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Interactive Transmission Form -->
-          <div class="contact-card form-box">
-            <h3 class="contact-card-title">ENCRYPTED MESSAGE DISPATCH</h3>
-            <form id="contact-form" onsubmit="handleFormSubmit(event)">
-              <div class="form-group">
-                <label for="form-name" class="form-label">SENDER CALLSIGN / NAME *</label>
-                <input type="text" id="form-name" class="form-input" required placeholder="e.g. Coach / Recruiter / Fellow Dev">
-              </div>
-
-              <div class="form-group">
-                <label for="form-email" class="form-label">RETURN FREQUENCY / EMAIL *</label>
-                <input type="email" id="form-email" class="form-input" required placeholder="e.g. scout@organization.com">
-              </div>
-
-              <div class="form-group">
-                <label for="form-subject" class="form-label">TRANSMISSION DIRECTIVE</label>
-                <select id="form-subject" class="form-input form-select">
-                  <option value="recruitment">Software Engineering Opportunity</option>
-                  <option value="football">Football Scouting / Competition</option>
-                  <option value="valorant">Valorant Tournament / Scrims</option>
-                  <option value="collaboration">Project Collaboration / Hackathon</option>
-                  <option value="general">General Transmission</option>
-                </select>
-              </div>
-
-              <div class="form-group">
-                <label for="form-message" class="form-label">DISPATCH CONTENT *</label>
-                <textarea id="form-message" class="form-input form-textarea" rows="4" required placeholder="Enter message payload..."></textarea>
-              </div>
-
-              <button type="submit" class="tactical-btn btn-primary btn-full" id="form-submit-btn">
-                <span class="btn-bracket">[</span>
-                <span class="btn-text">TRANSMIT PACKET</span>
-                <span class="btn-bracket">]</span>
-              </button>
-            </form>
-          </div>
-        </div>
-
-      </div>
+    <section class="contact-section section-wrap" id="contact">
+      <div class="section-label"><span>06</span><span>CONTACT</span></div>
+      <div class="contact-main"><p class="eyebrow">OPEN TO INTERNSHIPS &amp; PROJECTS</p><h2>Have something<br>to build together?</h2><p class="contact-copy">I’m open to software engineering internships, hackathons, and collaborative projects.</p><div class="contact-links"><a href="mailto:abhinavkumarjha@outlook.com">abhinavkumarjha@outlook.com ↗</a><a href="https://github.com/Abhinav-Jha07" target="_blank" rel="noreferrer">GitHub / Abhinav-Jha07 ↗</a><a href="https://www.linkedin.com/in/abhinav-jha-338224429/" target="_blank" rel="noreferrer">LinkedIn / Abhinav Jha ↗</a></div></div>
     </section>
   </main>
-
-  <!-- Notification Toast Container -->
-  <div id="toast-container" class="toast-container"></div>
-
-  <!-- Bottom Tactical Telemetry Footer -->
-  <footer class="tactical-footer">
-    <div class="footer-container">
-      <div class="footer-left">
-        <span class="telemetry-item">NODE: NST-PUNE-01</span>
-        <span class="telemetry-divider">|</span>
-        <span class="telemetry-item">SEC_LEVEL: RADIANT</span>
-        <span class="telemetry-divider">|</span>
-        <span class="telemetry-item" id="footer-theme-status">THEME: VALORANT PROTOCOL</span>
-      </div>
-      <div class="footer-center">
-        <span>ARCHITECTED FOR <strong class="text-accent">ABHINAV JHA</strong> • ALL RIGHTS RESERVED</span>
-      </div>
-      <div class="footer-right">
-        <a href="#hero" class="back-to-top" id="back-to-top-btn">TOP ▲</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scripts -->
-  <script src="js/audio.js"></script>
-  <script src="js/background.js"></script>
-  <script src="js/terminal.js"></script>
-  <script src="js/minigame.js"></script>
-  <script src="js/main.js"></script>
+  <footer class="site-footer section-wrap"><a class="wordmark" href="#top">AJ<span>.</span></a><span>© 2026 Abhinav Jha</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
